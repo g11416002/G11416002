@@ -1,5 +1,5 @@
 # 不同深度學習模型於 Food101 食物影像分類之效能分析與優化
-#使用 TensorFlow 提供的 Food101 10% Dataset 作為實驗資料集，原始資料集包含 101 種食物類別。為降低訓練成本並聚焦於模型效能比較，從中選取 10 種常見食物類別進行分類實驗。
+使用 TensorFlow 提供的 Food101 10% Dataset 作為實驗資料集，原始資料集包含 101 種食物類別。為降低訓練成本並聚焦於模型效能比較，從中選取 10 種常見食物類別進行分類實驗。
 
 **#因為資料集檔案超過 GitHub 上傳限制，故未將資料集直接上傳至 GitHub。相關資料集可透過以下網址下載：**
 https://storage.googleapis.com/ztm_tf_course/food_vision/10_food_classes_10_percent.zip
